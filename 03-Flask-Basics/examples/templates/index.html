@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <h1>🌶️ Welcome to <span class="highlight">Flask</span>!</h1>
+    <p>
+        This is a demo application showing Flask basics:
+    </p>
+    <ul style="margin: 1rem 0; padding-left: 1.5rem; color: #666;">
+        <li>Routing and URL building</li>
+        <li>Template inheritance with Jinja2</li>
+        <li>Handling forms and HTTP methods</li>
+        <li>JSON API endpoints</li>
+    </ul>
+    <p>
+        Try visiting <code>/user/yourname</code> or <code>/post/42</code>!
+    </p>
+    <br>
+    <a href="{{ url_for('guestbook') }}" class="btn">📝 Sign the Guestbook</a>
+</div>
+{% endblock %}
